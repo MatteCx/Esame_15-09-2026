@@ -35,19 +35,19 @@ class View():
 
 
         self.txtNumVoliMinimo = ft.TextField(label="Numero minimo di voli", width=250)
-        self.btnCreaGrafo = ft.ElevatedButton(text="Crea grafo", on_click=self._controller.handle_creaGrafo)
+        self.btnCreaGrafo = ft.Button(content="Crea grafo", on_click=self._controller.handle_creaGrafo)
         row1 = ft.Row([self.txtNumVoliMinimo, self.btnCreaGrafo],
                       alignment=ft.MainAxisAlignment.CENTER)
         self._page.controls.append(row1)
 
         self.ddStatoPartenza = ft.Dropdown(label="Stato iniziale", width=250, disabled=True)
-        self.btnStatiRaggiungibili = ft.ElevatedButton(text="Stati raggiungibili", width=180, disabled=True, on_click=self._controller.handle_statiRaggiungibili)
+        self.btnStatiRaggiungibili = ft.Button(content="Stati raggiungibili", width=180, disabled=True, on_click=self._controller.handle_statiRaggiungibili)
         row2 = ft.Row([self.ddStatoPartenza, self.btnStatiRaggiungibili],
                       alignment=ft.MainAxisAlignment.CENTER)
         self._page.controls.append(row2)
 
         self.txtNumStati = ft.TextField(label="Numero di Stati da visitare", width=250, disabled=True)
-        self.btnCercaItinerario = ft.ElevatedButton(text="Cerca itinerario", disabled=True)
+        self.btnCercaItinerario = ft.Button(content="Cerca itinerario", disabled=True)
         row3 = ft.Row([self.txtNumStati, self.btnCercaItinerario],
                       alignment=ft.MainAxisAlignment.CENTER)
         self._page.controls.append(row3)
