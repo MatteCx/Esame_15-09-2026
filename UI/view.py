@@ -47,7 +47,7 @@ class View():
         self._page.controls.append(row2)
 
         self.txtNumStati = ft.TextField(label="Numero di Stati da visitare", width=250, disabled=True)
-        self.btnCercaItinerario = ft.Button(content="Cerca itinerario", disabled=True)
+        self.btnCercaItinerario = ft.Button(content="Cerca itinerario", disabled=True, on_click=self._controller.handle_cercaItinerario)
         row3 = ft.Row([self.txtNumStati, self.btnCercaItinerario],
                       alignment=ft.MainAxisAlignment.CENTER)
         self._page.controls.append(row3)

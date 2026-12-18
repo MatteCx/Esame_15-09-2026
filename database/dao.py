@@ -65,5 +65,5 @@ class DAO:
         return result
 
 if __name__ == "__main__":
-    print(len(DAO.get_all_states(10)))
+    print(len(DAO.get_all_states(350)))
     print(DAO.get_all_connections())
